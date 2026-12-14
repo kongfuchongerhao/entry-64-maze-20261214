@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact shortest-path solver for a batch of grid mazes.
+"""Exact shortest-path solver for a batch of grid mazes (source only).
 
 Input (stdin, or /input/<id>.in files when stdin is empty):
     T, then T mazes. Each maze: "R C" followed by R rows of C
